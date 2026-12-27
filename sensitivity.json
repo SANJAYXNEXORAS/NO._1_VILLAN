@@ -1,0 +1,12 @@
+{
+ "_example": {
+  "general": 0,
+  "redDot": 0,
+  "scope2x": 0,
+  "scope4x": 0,
+  "sniper": 0,
+  "freeLook": 0,
+  "status": "tested",
+  "notes": "Copy this entry, rename it to the exact model name, enter tested values (0-200)."
+ }
+}
